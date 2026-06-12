@@ -35,3 +35,5 @@ In addition to cleaning the data, you must answer three specific business questi
 
 You can use the cell at the bottom of the notebook to print and verify your results. 
 When you are ready, our hidden automated test suite will execute your notebook from top to bottom and verify your `cleaned_sales.csv` and your metric variables.
+
+Best of luck!
