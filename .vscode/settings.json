@@ -1,0 +1,9 @@
+{
+  "//": "Workspace settings for the python-jupyter assessment container. Workspace scope beats the image's user settings, so this pins the notebook kernel even on an IDE image tag that predates the fix.",
+
+  "python.defaultInterpreterPath": "/usr/bin/python3",
+  "python.terminal.activateEnvironment": false,
+
+  "jupyter.askForKernelRestart": false,
+  "notebook.output.textLineLimit": 60
+}
